@@ -1,0 +1,16 @@
+title: Abhishek P M
+description: Aerospace Systems Engineer
+theme: minima
+
+plugins:
+
+* jekyll-feed
+
+header_pages:
+
+* resume.md
+* projects.md
+* blog.md
+
+author:
+name: Abhishek P M
