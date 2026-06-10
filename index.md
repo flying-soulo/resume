@@ -1,29 +1,27 @@
 ---
-
 layout: home
 title: Home
------------
+---
 
 # Abhishek P M
 
-Aerospace Systems Engineer focused on:
+Aerospace Systems Engineer
 
-* UAV Autopilots
-* Guidance and Control
-* Flight Software
-* Model Based Development
-* Navigation Systems
+Specializing in:
 
-## Current Areas of Interest
+- UAV Autopilots
+- Guidance and Control
+- Flight Software
+- Navigation Systems
+- Model Based Development
 
-* TECS
-* L1 Guidance
-* INS/EKF
-* ArduPilot Architecture
-* Autonomous UAV Systems
+## Featured Projects
 
-[View Resume](/resume)
+- UAV Autopilot Architecture
+- TECS Implementation
+- INS/EKF
+- Vision-Based Tracking
 
-[View Projects](/projects)
+## Latest Technical Notes
 
-[Technical Articles](/blog)
+(Automatically populated later)

@@ -15,3 +15,8 @@ author:
 
 baseurl: "/resume"
 url: "https://flying-soulo.github.io"
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/

@@ -6,24 +6,9 @@ permalink: /projects/
 
 # Projects
 
-## UAV Autopilot Architecture
+{% for project in site.projects %}
+## [{{ project.title }}]({{ project.url | relative_url }})
 
-Modular fixed-wing autopilot architecture inspired by ArduPilot.
+{{ project.excerpt }}
 
----
-
-## TECS Implementation
-
-Energy-based longitudinal control system.
-
----
-
-## INS + Kalman Filter
-
-Custom navigation stack implementation.
-
----
-
-## Vision-Based Gimbal Tracking
-
-Target tracking using pan/tilt stabilization.
+{% endfor %}
