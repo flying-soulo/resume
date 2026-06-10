@@ -1,0 +1,274 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{wrapfig}
+
+\geometry{left=1.5cm, top=1.5cm, right=1.5cm, bottom=1.5cm}
+
+\pagestyle{empty}
+\setlist[itemize]{left=5 mm, itemsep=1pt}
+
+\newcommand{\xfilll}[2][1ex]{
+    \dimen0=#2\advance\dimen0 by #1
+    \leaders\hrule height \dimen0 depth -#1\hfill}
+
+\newcommand{\mysection}[1]{
+    \section*{\color{RoyalBlue} \uppercase {#1} \xfilll[0pt]{0.5pt}}
+    \vspace{-0mm}
+}
+
+%-----------------------------------------------------------
+% Primary Heading (Role / Company)
+%-----------------------------------------------------------
+
+\newcommand{\headingone}[3]{%
+\vspace{0mm}
+\flushleft
+{\textbf{#1}} {\small \textit{#2}} \hfill {\small #3} \
+\vspace{0.5mm}
+}
+
+%-----------------------------------------------------------
+% Secondary Heading (Technical Subsections)
+%-----------------------------------------------------------
+
+\newcommand{\headingtwo}[1]{%
+\vspace{1mm}
+{\small\textbf{\color{RoyalBlue}#1}}
+\vspace{0mm}
+}
+
+\setlist[itemize]{
+itemsep=1pt,
+parsep=0pt,
+topsep=2pt,
+partopsep=0pt,
+leftmargin=5mm
+}
+
+% \setlist[itemize]{itemsep=1pt, parsep=0pt, topsep=2pt, partopsep=0pt, leftmargin=*}
+
+\hypersetup{colorlinks=true,urlcolor=blue}
+
+\begin{document}
+
+%-----------------------------------------------------------
+% Header
+%-----------------------------------------------------------
+
+\begin{center}
+{\LARGE\bfseries Abhishek P M}\\
+
+\faPhone*~+91-8904425106 \:
+\faEnvelope~\href{mailto:abhishekpm451@gmail.com}{abhishekpm451@gmail.com} \:
+\faLinkedin ~\href{https://www.linkedin.com/in/abhishek-p-m/}{linkedin.com/in/abhishek-p-m} 
+% \: \faGithub*~\href{https://github.com/flying-soulo}{github.com/flying-soulo}
+\end{center}
+
+%-------------------------------------------------------------
+% SUMMARY
+%--------------------------------------------------------------
+
+\mysection{Summary}
+
+Aerospace Systems Engineer with experience in autopilot architecture, guidance and control systems, model-based development, flight testing, and embedded aerospace software. Currently focused on developing modular autonomous flight systems, navigation algorithms, and advanced control architectures for UAV platforms.
+
+\vspace{-1mm}
+
+\flushleft Interested in building integrated autonomous aviation ecosystems involving collaborative aircraft, swarm systems, UCAVs, cognitive airborne platforms, and advanced navigation, perception, and sensing technologies.
+
+
+
+%-------------------------------------------------------------
+% PROFESSIONAL EXPERIENCE
+%--------------------------------------------------------------
+
+\mysection{Professional Experience}
+
+\headingone{Sr. Executive -- Control Systems}{$|$ Tata Advanced Systems Limited (TASL), Bangalore}{Aug'25 -- Present}
+
+% \vspace{-2mm}
+
+{\headingtwo {VTOL Guidance, Control and Integration}}
+\begin{itemize}
+\item Integrated, tuned, and flight-tested \textbf{EX178} engine systems with UAV autopilot command-and-control interfaces.
+\item Integrated and evaluated sensor-fusion algorithms on VTOL platforms to assess navigation and control feasibility.
+\item Developed and integrated improved VTOL landing logic optimized for both hard and soft landing surfaces.
+\item Integrated SLA based gimbal payload systems with existing autopilot command-and-control architecture and validated functionality through system testing.
+\end{itemize}
+
+\vspace{-1mm}
+
+\headingtwo{Vision-Based Tracking and Gimbal Optimization}
+
+\begin{itemize}
+\item Improved gimbal tracking using adaptive PID control based on field-of-view scaling and pixel-error response.
+\item Optimized proportional and integral control response across varying target pixel-error conditions.
+\item Studied lens distortion and implemented dynamic pixel-to-angle conversion using \textbf{OpenCV}-based calibration.
+\end{itemize}
+
+\vspace{-1mm}
+
+{\headingtwo {Autonomous Flight Software Development}}
+\begin{itemize}
+\item Developing modular \textbf{DO-178C} oriented CTOL autopilot architecture,  flight and embedded software.
+\item Developing a model-based CTOL autopilot using \textbf{Ansys SCADE} with modular flight-control and mission-management architecture with capabilities of multi uav coordination.
+\item Developing an advanced navigation solution inspired by \textbf{EKF3}-style estimation architectures.
+\end{itemize}
+
+\headingone{GNC Software Engineer}{$|$ Tata Advanced Systems Limited (TASL), Bangalore}{Feb'25 -- Aug'25}
+
+\begin{itemize}
+\item Evaluated \textbf{Ansys SCADE Suite} for UAV autopilot development through rapid prototyping of multicopter flight mode management, controller, and mixer architectures integrated with ground-test setups.
+\item Integrated geofence and platform authentication algorithms and conducted ground and flight testing.
+\item Supported \textbf{DGCA certification} activities including ATP formulation and execution, system-level validation.
+\end{itemize}
+
+
+\headingone{Product Development Intern}{$|$ ideaForge, Mumbai}{Jun'23 -- Sep'23}
+
+\begin{itemize}
+\item Conducted feasibility studies for higher weight-class \textbf{Hybrid eVTOLs}, including tilt-triplane configurations.
+\item Built parametric models and conducted power estimation using momentum theory and component build-up methods.
+\item Used \textbf{OpenVSP} simulations to analyze aerodynamic behavior and refine conceptual vehicle configurations.
+\end{itemize}
+
+%--------------------------------------------------------------------
+% TECHNICAL PROJECTS
+%--------------------------------------------------------------------------
+
+\mysection{Technical Projects}
+
+\headingone{UAV Simulation Framework}{Personal Project}{Feb'25 -- Present}
+
+\textit{GitHub: \href{https://github.com/flying-soulo/UAV_simulation}{flying-soulo/UAV\_simulation}}
+
+\begin{itemize}
+\item Designed and implemented \textbf{6-DOF simulation framework} focused on flight-control development and testing.
+\item Built modular infrastructure for rapid prototyping of guidance, navigation, and control algorithms.
+\item Modeled hybrid \textbf{VTOL flight dynamics}, including transition phases using first-principles flight mechanics.
+\item Designed and validated control architectures and tracking algorithms for autonomous aerial systems.
+\item Integrated VPython-based \textbf{3D visualization} for real-time telemetry, debugging, and controller evaluation.
+\end{itemize}
+
+\headingone{Smart India Hackathon 2023}{Senior Hardware Edition $|$ Team Avlokan}{Dec'23}
+
+\begin{itemize}
+\item Secured first place in a national 5-day hardware hackathon for a drone-based intelligent magnetic sensing system.
+\item Designed and built an \textbf{L+C Quadplane} with integrated onboard processing and sensor systems.
+\item Enabled real-time onboard data processing and transmission to Ground Control Station for anomaly monitoring.
+\end{itemize}
+
+\headingone{Rotor-Wing Interaction Analysis using VLM}{}{Sep'23 -- Nov'23}
+
+% \textit{Prof. Dhwanil Shukla }
+
+\begin{itemize}
+\item Performed aerodynamic analysis using \textbf{Vortex Lattice Methods (VLM)} and FLOWUnsteady.
+\item Investigated rotor-wing interaction effects and rotorwash impact on wing aerodynamics.
+\item Conducted steady-flight simulations involving wing-propeller aerodynamic coupling.
+\end{itemize}
+
+\headingone{Low-Speed Axial Compressor Design}{}{Spring 2022-23}\\
+% \textit{Prof. A M Pradeep}
+
+\begin{itemize}
+\item Designed and analyzed a low-speed axial compressor stage for specified performance requirements.
+\item Generated compressor blade geometry using free-vortex design methodology and validated using simulation tools.
+\item Performed aerodynamic and performance evaluation using \textbf{SolidWorks} and \textbf{Multall}.
+\end{itemize}
+
+\headingone{Automated Hydroponics System and Startup Study}{}{2021 -- 2022}
+
+\begin{itemize}
+\item Developed an automated hydroponics system integrating sensors, actuators, and embedded control logic.
+\item Conducted startup feasibility and business-model evaluation for scalable smart-agriculture applications.
+\item Secured first place at IIT Bombay's \textbf{ITSP 2020-21} among 50+ competing projects.
+\end{itemize}
+
+\headingone{Remote Controlled Aircraft}{$|$ Team Lockheed}{Oct'21 -- Nov'21}
+
+\begin{itemize}
+\item Ranked within the top \textbf{8} teams among more than \textbf{40} participating teams.
+\item Computed design parameters to improve endurance, maneuverability, and aerodynamic efficiency.
+\item Designed and fabricated cambered airfoil and fuselage configurations for optimized aerodynamic performance.
+\end{itemize}
+
+%-------------------------------------------------------------------------
+% LEADERSHIP EXPERIENCE
+%-------------------------------------------------------------------------
+
+\mysection{Leadership Experience}
+
+{\flushleft \bf \large{Team Rakshak, IIT Bombay}}\\
+
+\textit{A multidisciplinary IIT Bombay team focused on the development of autonomous unmanned aerial systems for logistics, mapping, surveillance, and search-and-rescue missions.}
+
+\headingone{Team President}{}{May'23 -- Aug'24}
+
+\begin{itemize}
+\item Led a cross-functional team of more than \textbf{30} members for UAV design, integration, testing, and flight operations.
+\item Led participation in \textbf{Air Cargo Challenge 2024} and \textbf{iMechE UAS Challenge 2024}.
+\item Secured the \textbf{Operational Supportability Award} at iMechE UAS Challenge 2024.
+\item Managed subsystem integration across avionics, controls, propulsion, mission planning, and flight operations.
+\end{itemize}
+
+\headingone{Avionics and Controls Subsystem Lead}{}{Sep'22 -- May'23}
+
+\begin{itemize}
+\item Led projects focused on RTK GPS navigation and SLAM integration for autonomous UAV systems.
+\item Executed field testing and integration of features with Pixhawk-based autopilot systems.
+\end{itemize}
+
+\headingone{Controls Design Engineer}{}{Apr'22 -- Sep'22}
+
+\begin{itemize}
+\item Part of SUAS'22 team ranked 30th overall and 27th in Technical Design among 75 international teams.
+\item Developed and tested F450 quadcopter systems for autonomous waypoint navigation, and payload-drop missions.
+\end{itemize}
+
+%-------------------------------------------
+% EDUCATION
+%-------------------------------------------
+
+\mysection{Education}
+
+\begin{tabular}{p{14.8cm} r}
+\textbf{Indian Institute of Technology Bombay} & 2020 -- 2024 \\
+B.Tech in Aerospace Engineering & Mumbai, India
+\end{tabular}
+
+%-------------------------------------------
+% TECHNICAL SKILLS
+%-------------------------------------------
+
+\mysection{Technical Skills}
+
+\begin{tabular}{p{4cm} l}
+\textbf{Programming:} & C, C++, Python, MATLAB, Git \\
+\textbf{Model-Based Design:} & Ansys SCADE, Simulink, Aerospace Blockset \\
+% \textbf{Autopilot and GNC:} & Autopilot Development, Flight Mode Management, Guidance \& Control, Sensor Fusion \\
+\textbf{Tools and Software:} & OpenCV, OpenVSP, XFLR5, SolidWorks, CrossWroks, STM32CubeIDE, Ansys \\ % to be added AI related softwares
+\end{tabular}
+
+% %-------------------------------------------
+% % KEY COURSES
+% %-------------------------------------------
+
+% \mysection{Key Courses}
+
+% \setlength{\tabcolsep}{5pt}
+% \begin{tabular}{p{3cm} p{14cm}}
+% \textbf{Aerospace} & Aircraft Design, Flight Mechanics, Aircraft Propulsion, Compressible and Incompressible Fluid Mechanics, Modelling and Simulation, Rotary Wing Aerodynamics \\
+% \textbf{Controls and Computing} & Linear Algebra, Computer Programming, Data Analysis and Interpretation, Embedded Systems \\
+% \textbf{Others} & Electronic Devices and Circuits, Analog Circuits, Engineering Drawing, Economics
+% \end{tabular}
+
+\end{document}
