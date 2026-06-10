@@ -3,14 +3,15 @@ description: Aerospace Systems Engineer
 theme: minima
 
 plugins:
-
-* jekyll-feed
+  - jekyll-feed
 
 header_pages:
-
-* resume.md
-* projects.md
-* blog.md
+  - resume.md
+  - projects.md
+  - blog.md
 
 author:
-name: Abhishek P M
+  name: Abhishek P M
+
+baseurl: "/resume"
+url: "https://flying-soulo.github.io"
