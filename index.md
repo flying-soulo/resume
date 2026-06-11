@@ -1,27 +1,59 @@
 ---
-layout: home
+
+layout: page
 title: Home
----
+-----------
 
 # Abhishek P M
 
-Aerospace Systems Engineer
+### Aerospace Systems Engineer
 
-Specializing in:
+Designing autonomous flight systems with a focus on guidance, control, navigation, and flight software for UAV platforms.
 
-- UAV Autopilots
-- Guidance and Control
-- Flight Software
-- Navigation Systems
-- Model Based Development
+---
 
-## Featured Projects
+## Core Expertise
 
-- UAV Autopilot Architecture
-- TECS Implementation
-- INS/EKF
-- Vision-Based Tracking
+* UAV Autopilots
+* Guidance and Control
+* Flight Software
+* Model-Based Development
 
-## Latest Technical Notes
+---
 
-(Automatically populated later)
+## Technical Areas
+
+### Guidance
+
+* L1 Guidance
+* Path Following
+* Target Tracking
+
+### Control
+
+* TECS
+* PID Control
+* Fixed-Wing Flight Control
+
+### Software
+
+* Embedded C
+* Python
+* SCADE
+* Model-Based Design
+
+---
+
+## Resume
+
+View my latest resume:
+
+[Open Resume]({{ site.baseurl }}/resume/)
+
+---
+
+## GitHub
+
+Source code and projects:
+
+[GitHub Profile](https://github.com/flying-soulo)

@@ -1,22 +1,15 @@
 title: Abhishek P M
 description: Aerospace Systems Engineer
+
+url: "https://flying-soulo.github.io"
+baseurl: "/resume"
+
 theme: minima
 
-plugins:
-  - jekyll-feed
+author: Abhishek P M
 
 header_pages:
   - resume.md
-  - projects.md
-  - blog.md
 
-author:
-  name: Abhishek P M
-
-baseurl: "/resume"
-url: "https://flying-soulo.github.io"
-
-collections:
-  projects:
-    output: true
-    permalink: /projects/:name/
+plugins:
+  - jekyll-feed

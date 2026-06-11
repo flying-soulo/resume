@@ -31,6 +31,10 @@ jobs:
           mkdir -p assets/pdf
           cp resume.pdf assets/pdf/resume.pdf
 
+      - name: Verify PDF
+        run: |
+          ls -R assets
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
