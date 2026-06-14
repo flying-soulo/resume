@@ -1,59 +1,39 @@
 ---
-
-layout: page
-title: Home
+layout: default
 ---
 
-# Abhishek P M
+<div style="padding-top:40px;padding-bottom:30px;">
 
-### Aerospace Systems Engineer
+<h1>Aerospace Systems Engineer</h1>
 
-Designing autonomous flight systems with a focus on guidance, control, navigation, and flight software for UAV platforms.
+<p style="font-size:1.2em;">
+Guidance • Control • Navigation • Flight Software
+</p>
 
----
+<p>
+Designing autonomous UAV systems with a focus on
+autopilot architecture, navigation algorithms,
+flight control systems and model-based development.
+</p>
 
-## Core Expertise
+<p>
+<a href="{{ site.baseurl }}/resume/"
+   style="padding:10px 20px;border:1px solid #333;text-decoration:none;">
+Resume
+</a>
 
-* UAV Autopilots
-* Guidance and Control
-* Flight Software
-* Model-Based Development
+<a href="https://github.com/flying-soulo"
+style="padding:10px 20px;border:1px solid #333;text-decoration:none;margin-left:10px;">
+GitHub </a>
 
----
+<a href="https://linkedin.com/in/abhishek-p-m"
+style="padding:10px 20px;border:1px solid #333;text-decoration:none;margin-left:10px;">
+LinkedIn </a>
 
-## Technical Areas
+<a href="mailto:abhishekpm451@gmail.com"
+style="padding:10px 20px;border:1px solid #333;text-decoration:none;margin-left:10px;">
+Email </a>
 
-### Guidance
+</p>
 
-* L1 Guidance
-* Path Following
-* Target Tracking
-
-### Control
-
-* TECS
-* PID Control
-* Fixed-Wing Flight Control
-
-### Software
-
-* Embedded C
-* Python
-* SCADE
-* Model-Based Design
-
----
-
-## Resume
-
-View my latest resume:
-
-[Open Resume]({{ site.baseurl }}/resume/)
-
----
-
-## GitHub
-
-Source code and projects:
-
-[GitHub Profile](https://github.com/flying-soulo)
+</div>
